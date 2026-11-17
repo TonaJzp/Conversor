@@ -11,6 +11,7 @@
       "icon": "./assets/expo.icon"
     },
     "android": {
+      "package": "com.minitona.conversor",
       "adaptiveIcon": {
         "backgroundColor": "#FF6A55",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -36,6 +37,17 @@
     ],
     "experiments": {
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "83320ff2-0586-4544-905f-e7c0d4f32b4f"
+      }
+    },
+    "owner": "minitona"
   }
 }
